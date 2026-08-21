@@ -191,6 +191,6 @@ These are not debts to pay down; they are boundaries on what any number here can
 
 ## A note for whoever takes ownership
 
-The licence in `LICENSE` reads *"Proprietary, all rights reserved… Created in connection with an internship at Cent Capital LLC; not licensed for reuse."* Licensing on transfer is a decision for the owner and Cent Capital, not something this documentation should presume.
+VaultLedger is open source under the Apache License 2.0. `NOTICE` preserves the known copyright attribution to Abhinav Gupta and the project's connection to an internship at [Cent Capital LLC](https://cent.capital). Third-party dependencies and separately downloaded model weights retain their own licenses.
 
-Separately, `CLAUDE.md` and `PM_OS_HANDOVER.md` reference a private workspace at `~/Desktop/PM-OS` that will not exist on any other machine. The repository does not depend on it to build, test, or run — the reference is a routing convention for where narrative artifacts live — but a new owner should know those paths are not resolvable outside the original author's laptop.
+Historical narrative work remains outside this repository. The repository does not depend on that external workspace to build, test, or run.

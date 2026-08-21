@@ -21,13 +21,8 @@ Two paths: the **non-technical** one-click launcher, and the **developer** comma
 
 Intended for a non-technical recipient. Expect **15–45 minutes for the first launch** on a typical connection: it downloads the 5.2 GB `qwen3:8b` answer model, the ~0.3 GB `nomic-embed-text` search model, and a ~2 GB private app environment. Later launches reuse all of it.
 
-1. Download the repository ZIP and double-click it once to unpack.
-   > **Maintainer TODO:** this step needs the repository's ZIP URL
-   > (`https://github.com/<org>/vaultledger/archive/refs/heads/main.zip`).
-   > It is deliberately not filled in here because ownership is being
-   > transferred and the previous owner's personal URL would break.
-   > This is the **first link a non-technical recipient clicks** — fill it in
-   > before handing the wiki to anyone. `README.md:44` needs the same edit.
+1. [Download the repository ZIP](https://github.com/Cent-Capital/VaultLedger/archive/refs/heads/main.zip)
+   and double-click it once to unpack.
 2. Open the unpacked folder. **On the first launch, right-click `Launch VaultLedger.command`, choose Open, then Open again in the confirmation dialog.** This one-time Gatekeeper step is needed because the launcher is not code-signed (ADR-0011 deliberately avoids a paid developer account). Afterwards a normal double-click works.
 3. Do not close the small Terminal window — it is the progress and status window. You do not need to type in it.
 4. If Python or Ollama is missing, the launcher opens the official download page and stops with instructions.
